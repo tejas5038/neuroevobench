@@ -1,0 +1,29 @@
+
+device: "cuda"   # set to "cpu" if you don't have a GPU
+
+search:
+  population_size: 6
+  num_generations: 2
+  tournament_size: 3
+  num_elites: 2
+
+training:
+  batch_size: 16
+  num_workers: 2
+
+  stage1:
+    epochs: 1
+    lr: 1e-3
+    max_steps: 40
+
+  stage2:
+    epochs: 1
+    lr: 5e-4
+    max_steps: 80
+
+dataset:
+  num_train: 256
+  num_val: 64
+  image_size: 64
+  vocab_size: 30522
+  max_text_len: 24
